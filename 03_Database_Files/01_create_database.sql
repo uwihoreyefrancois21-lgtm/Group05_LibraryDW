@@ -1,0 +1,3 @@
+-- 01: Database setup for PostgreSQL.
+-- Create the database once in pgAdmin:  CREATE DATABASE library_dw;
+-- The Python scripts connect to it through db_config.py.

@@ -1,0 +1,7 @@
+source_table	record_id	reason
+book_transactions	9001	unparseable CheckoutDate 'sometime in 2024'
+book_transactions	9002	unparseable CheckoutDate 'sometime in 2024'
+book_transactions	9003	unparseable CheckoutDate 'sometime in 2024'
+digital_usage	DL-R1502	non-numeric DownloadCount 'N/A'
+room_bookings	9901	invalid DurationHours 'two hours'
+room_bookings	9902	invalid DurationHours 'two hours'

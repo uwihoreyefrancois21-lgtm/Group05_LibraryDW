@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+python.venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ty/
+
+# Secrets and local machine config (never commit these)
+.streamlit/secrets.toml
+.env
+*.env
+
+# IDE / tooling runtime state (not part of the project deliverable)
+.agents/
+.github/modernize/.runtime/
+.vscode/
+.idea/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
